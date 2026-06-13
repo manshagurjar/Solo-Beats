@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solo Beats - Feel The Rhythm, Live The Beat. Listen to the latest music, trending tracks and watch official music videos.">
+    <title>Solo Beats | Music Channel</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+        <div class="equalizer">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">SOLO<span>BEATS</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#latest">Latest</a></li>
+                <li><a href="#trending">Trending</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="SOLO BEATS">SOLO BEATS</h1>
+            <p class="tagline">Feel The Rhythm, Live The Beat</p>
+            <div class="hero-btns">
+                <a href="https://youtube.com" target="_blank" class="btn-neon">
+                    <i class="fab fa-youtube"></i> Subscribe
+                </a>
+                <a href="#latest" class="btn-outline">Listen Now</a>
+            </div>
+        </div>
+        <!-- Background Audio Visualizer Element (Decor) -->
+        <canvas id="visualizer"></canvas>
+    </section>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="songSearch" placeholder="Search for songs or artist...">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">About <span class="red-text">Solo Beats</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Solo Beats is the premier destination for high-energy music and visual experiences. Founded in 2023, we bridge the gap between underground talent and global stages. We curate the best in hip-hop, electronic, and pop fusion.</p>
+                    <p>Join our community of rhythm lovers and stay updated with the hottest drops of the year.</p>
+                    <ul class="stats">
+                        <li><span class="counter" data-target="150">0</span>k+ Subscribers</li>
+                        <li><span class="counter" data-target="500">0</span>+ Songs</li>
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <div class="circle-glow"></div>
+                    <i class="fas fa-headphones-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Songs Section -->
+    <section id="latest" class="section-padding dark-bg">
+        <div class="container">
+            <h2 class="section-title">Latest <span class="red-text">Releases</span></h2>
+            <div class="songs-grid" id="songsGrid">
+                <!-- Song Card 1 -->
+                <div class="song-card" data-artist="Neon Vibes">
+                    <div class="song-img">
+                        <img src="https://images.unsplash.com/photo-1493225255756-d9584f8606e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="song-info">
+                        <h3>Midnight Drive</h3>
+                        <p>Neon Vibes</p>
+                    </div>
+                </div>
+                <!-- Song Card 2 -->
+                <div class="song-card" data-artist="Solo Team">
+                    <div class="song-img">
+                        <img src="https://images.unsplash.com/photo-1514525253440-b393452e8d26?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="song-info">
+                        <h3>City Lights</h3>
+                        <p>Solo Team</p>
+                    </div>
+                </div>
+                <!-- Song Card 3 -->
+                <div class="song-card" data-artist="DJ Wave">
+                    <div class="song-img">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b619?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="song-info">
+                        <h3>Deep Bass</h3>
+                        <p>DJ Wave</p>
+                    </div>
+                </div>
+                 <!-- Song Card 4 -->
+                 <div class="song-card" data-artist="Red Note">
+                    <div class="song-img">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a5d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="song-info">
+                        <h3>Electric Soul</h3>
+                        <p>Red Note</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Video / Trending -->
+    <section id="trending" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="red-text">Videos</span></h2>
+            <div class="video-grid">
+                <div class="video-card main-video">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Main Video" allowfullscreen></iframe>
+                    </div>
+                    <h3>Official Music Video: The Revolution</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/jNQXAC9IVRw" title="Trending Video" allowfullscreen></iframe>
+                    </div>
+                    <h3>Top 10 Beats of the Month</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-padding dark-bg">
+        <div class="container">
+            <h2 class="section-title">Visual <span class="red-text">Gallery</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Concert"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1459749411177-3a293022c823?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Studio"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Mic"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Crowd"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a5d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Party"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1571266028243-3716f02d2d2e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Neon"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social & Contact -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In <span class="red-text">Touch</span></h2>
+                    <p>For collaborations or inquiries.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-spotify"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Message" rows="5" required></textarea>
+                    <button type="submit" class="btn-neon">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">SOLO<span>BEATS</span></div>
+            <p>&copy; 2023 Solo Beats Music Channel. All Rights Reserved.</p>
+            <div class="scroll-top" id="scrollTop">
+                <i class="fas fa-arrow-up"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
